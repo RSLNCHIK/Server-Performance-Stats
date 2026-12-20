@@ -22,7 +22,7 @@ The Project-URL: https://roadmap.sh/projects/server-stats
 
 A simple server stats script to analyse and display the results of performance of a server on Linux.
 
-## Get Started
+### Get Started
 
 1. Clone the repository:
 
@@ -37,7 +37,7 @@ cd Server-Performance-Stats
 chmod +x server_stats.sh
 ```
 
-3. Run the srcipt
+3. Run the script
 
 ```bash
 ./server_stats.sh
