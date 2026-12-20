@@ -17,3 +17,30 @@ Total CPU usage
 - Top 5 processes by memory usage
 
 The Project-URL: https://roadmap.sh/projects/server-stats
+
+---
+
+A simple server stats script to analyse and display the results of performance of a server on Linux.
+
+## Get Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/RSLNCHIK/Server-Performance-Stats.git
+cd Server-Performance-Stats
+```
+
+2. Make the script executable
+
+```bash
+chmod +x server_stats.sh
+```
+
+3. Run the srcipt
+
+```bash
+./server_stats.sh
+```
+
+**This project is part of roadmap.sh DevOp projects.**
