@@ -20,7 +20,7 @@ The Project-URL: https://roadmap.sh/projects/server-stats
 
 ---
 
-A simple server stats script to analyse and display the results of performance of a server on Linux.
+A simple server stats script to analyse and display the results of performance of a server on Linux...
 
 ### Get Started
 
