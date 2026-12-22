@@ -75,7 +75,7 @@ log_archive() {
 if [[ $# -ne 1 ]]; then
     echo "Usage: $0 <log-directory>"
     echo "Try again"
-    eixt 1
+    exit 1
 fi
 
 log_archive "$1"
