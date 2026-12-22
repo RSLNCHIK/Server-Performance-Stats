@@ -28,7 +28,7 @@ A simple server stats script to analyse and display the results of performance o
 
 ```bash
 git clone https://github.com/RSLNCHIK/Server-Performance-Stats.git
-cd linux_server
+cd Server-Performance_Stats/linux_server
 ```
 
 2. Make the script executable
