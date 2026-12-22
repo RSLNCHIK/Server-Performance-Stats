@@ -16,7 +16,7 @@ Total CPU usage
 
 - Top 5 processes by memory usage
 
-The Project-URL: https://roadmap.sh/projects/server-stats
+The project URL: https://roadmap.sh/projects/server-stats
 
 ---
 
